@@ -39,3 +39,12 @@ Docs are written using Sphinx and hosted on read the docs, requirements for gene
 ```
 pip install -r docs/requirements.txt
 ```
+
+## Windows installer
+
+Use [Inno Setup](https://jrsoftware.org/isinfo.php) to build a Windows installer from the PyInstaller output.
+
+```
+pyinstaller gdirsync.spec
+iscc installer\windows.iss
+```
